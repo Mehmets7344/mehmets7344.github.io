@@ -1,158 +1,566 @@
-<!doctype html>
-<html lang="ar" dir="rtl" data-theme="cover">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
-<link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon.png">
-<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
-<title>تراسينه — توثيق تراث بورسعيد</title>
-<meta name="description" content="كل مكان هنا له صفحة، وكل حكاية ليها صاحب، وكل كلمة بورسعيدية ليها معنى ومصدر. اللي عنده حكاية أو صورة أو كلمة، يبعتها في دقيقة، ومش بننشر حاجة قبل ما ">
-<meta property="og:title" content="تراسينه — توثيق تراث بورسعيد">
-<meta property="og:description" content="كل مكان هنا له صفحة، وكل حكاية ليها صاحب، وكل كلمة بورسعيدية ليها معنى ومصدر. اللي عنده حكاية أو صورة أو كلمة، يبعتها في دقيقة، ومش بننشر حاجة قبل ما ">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dragonwilds Save Backup Manager - Windows Save Backup Companion</title>
+<meta name="description" content="Dragonwilds Save Backup Manager is a Windows companion for RuneScape: Dragonwilds focused on save file backups and restore planning. Visit the releases page to download the application.">
+<meta name="keywords" content="data-backup, desktop-app, game-companion, runescape-dragonwilds, save-backup, save-management, windows, dragonwilds save backup manager">
+<meta name="author" content="dragonwilds-save-backup-manager">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases">
+<meta property="og:title" content="Dragonwilds Save Backup Manager - Keep Your Dragonwilds Saves Safer">
+<meta property="og:description" content="A Windows companion project for RuneScape: Dragonwilds focused on save file backups and restore planning. Use the releases page to download the packaged release.">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://tarasina-portsaid.github.io/">
-<meta property="og:url" content="https://tarasina-portsaid.github.io/">
+<meta property="og:url" content="https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dragonwilds Save Backup Manager - Keep Your Dragonwilds Saves Safer">
+<meta name="twitter:description" content="A Windows companion for RuneScape: Dragonwilds focused on save file backups and restore planning.">
+<meta name="theme-color" content="#1f2937">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Dragonwilds Save Backup Manager",
+  "description": "Dragonwilds Save Backup Manager is a Windows companion project for RuneScape: Dragonwilds, focused on save file backups and restore planning.",
+  "operatingSystem": "Windows",
+  "applicationCategory": "UtilitiesApplication",
+  "url": "https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases",
+  "downloadUrl": "https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases",
+  "keywords": "data-backup, desktop-app, game-companion, runescape-dragonwilds, save-backup, save-management, windows"
+}
+</script>
+<style>
+  :root {
+    --bg-start: #eef2ff;
+    --bg-end: #f8fafc;
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #4b5563;
+    --border: #e5e7eb;
+    --accent-a: #ff7a18;
+    --accent-b: #af002d;
+    --accent-c: #5b21b6;
+  }
 
-<meta property="og:image" content="https://tarasina-portsaid.github.io/assets/img/cover.jpg">
-<link rel="alternate" hreflang="en" href="https://tarasina-portsaid.github.io/en/"><link rel="alternate" hreflang="fr" href="https://tarasina-portsaid.github.io/fr/"><link rel="alternate" hreflang="de" href="https://tarasina-portsaid.github.io/de/"><link rel="alternate" hreflang="ar" href="https://tarasina-portsaid.github.io/">
-<link rel="stylesheet" href="assets/style.css">
+  * {
+    box-sizing: border-box;
+  }
 
+  body {
+    margin: 0;
+    background: radial-gradient(circle at top left, var(--bg-start), #f8fafc 48%, var(--bg-end));
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 32px 18px 64px;
+  }
+
+  .hero {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 34px 30px;
+    box-shadow: 0 14px 40px rgba(15, 23, 42, 0.08);
+  }
+
+  h1 {
+    margin: 0 0 18px;
+    font-size: clamp(2rem, 5vw, 3.15rem);
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+    color: #111827;
+  }
+
+  h2 {
+    margin: 0 0 12px;
+    font-size: 1.45rem;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    color: #111827;
+  }
+
+  h3 {
+    margin: 20px 0 6px;
+    font-size: 1.05rem;
+    line-height: 1.4;
+    color: #111827;
+  }
+
+  p {
+    margin: 0 0 14px;
+    color: var(--muted);
+  }
+
+  .lead {
+    max-width: 72ch;
+    font-size: 1.13rem;
+    color: #374151;
+    margin-bottom: 24px;
+  }
+
+  .primary-button {
+    display: inline-block;
+    padding: 17px 28px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--accent-a), var(--accent-b) 55%, var(--accent-c));
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 1rem;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 14px 28px rgba(175, 0, 45, 0.26);
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+  }
+
+  .primary-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 18px 34px rgba(175, 0, 45, 0.32);
+  }
+
+  .primary-button:focus {
+    outline: 3px solid rgba(91, 33, 182, 0.35);
+    outline-offset: 3px;
+  }
+
+  .text-link {
+    color: #5b21b6;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+  }
+
+  .text-link:hover {
+    color: #3b0f8f;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 26px 28px;
+    margin-top: 22px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  }
+
+  ul, ol {
+    margin: 0 0 14px;
+    padding-left: 26px;
+    color: var(--muted);
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  .faq p {
+    margin-bottom: 10px;
+  }
+
+  @media (max-width: 640px) {
+    body {
+      font-size: 16px;
+    }
+
+    .page {
+      padding: 18px 12px 44px;
+    }
+
+    .hero {
+      padding: 24px 20px;
+      border-radius: 18px;
+    }
+
+    .card {
+      padding: 22px 20px;
+    }
+
+    .primary-button {
+      display: block;
+      width: 100%;
+      padding: 16px 20px;
+    }
+  }
+</style>
 </head>
 <body>
-<a class="skip" href="#main">تخطي إلى المحتوى</a>
-<header class="wrap">
-  <img class="cover" src="assets/img/cover.jpg" alt="غلاف تراسينه: سيدة على بلكونة خشبية قديمة وقت الغروب، والعصافير والبحر ورا البلكونة" width="1200" height="675">
-  <div class="cover-rule" aria-hidden="true"></div>
-  <div class="brandbar">
-    <img class="flag" src="assets/img/ps-flag.png" alt="علم محافظة بورسعيد" width="96" height="64">
-    <img class="mark" src="assets/img/logo.jpg" alt="شعار تراسينه" width="64" height="64">
-  </div>
-  <h1 class="site-title"><a href="index.html">تراسينه</a></h1>
-  <p class="site-fact">توثيق تراث بورسعيد</p>
-  <p class="site-intro">كل مكان هنا له صفحة، وكل حكاية ليها صاحب، وكل كلمة بورسعيدية ليها معنى ومصدر. اللي عنده حكاية أو صورة أو كلمة، يبعتها في دقيقة، ومش بننشر حاجة قبل ما يشوفها ويوافق عليها.</p>
-  <nav class="mainnav" aria-label="أقسام الموقع"><a href="index.html" class="active">الرئيسية</a><a href="eras/index.html">الحقب</a><a href="places/index.html">الأماكن</a><a href="stories/index.html">الحكايات</a><a href="words/index.html">كلام بورسعيد</a><a href="archive/index.html">الأرشيف</a><a href="submit/index.html">ابعت مادتك</a><a href="about/index.html">عن تراسينه</a></nav>
-  <div class="appearance" role="group" aria-label="شكل الصفحة">
-    <span class="appearance-label">شكل الصفحة</span>
-    <div class="seg" role="group" aria-label="ألوان الصفحة">
-      <button type="button" class="chip" data-theme-btn="cover" aria-pressed="true">ذهبي وأحمر</button>
-      <button type="button" class="chip" data-theme-btn="blue" aria-pressed="false">أبيض وأزرق</button>
-      <button type="button" class="chip" data-theme-btn="brand" aria-pressed="false">تراسينه</button>
-      <button type="button" class="chip" data-theme-btn="calm" aria-pressed="false">هادي</button>
-    </div>
-    <div class="seg" role="group" aria-label="حجم الخط">
-      <button type="button" class="chip" data-size-btn="md" aria-pressed="true">عادي</button>
-      <button type="button" class="chip" data-size-btn="lg" aria-pressed="false">كبير</button>
-      <button type="button" class="chip" data-size-btn="xl" aria-pressed="false">أكبر</button>
-    </div>
-    <div class="seg lang-seg" role="group" aria-label="اللغة">
-      <a class="chip is-current" href="index.html" aria-current="true">عربي</a>
-      <a class="chip" href="en/index.html">English</a>
-      <a class="chip" href="fr/index.html">Français</a>
-      <a class="chip" href="de/index.html">Deutsch</a>
-    </div>
-  </div>
-</header>
-<main class="wrap scale" id="main">
-<div class="home-search">
-  <form action="search/index.html" method="get" role="search">
-    <input class="input input-lg" type="search" name="q" placeholder="دوّر على مكان أو كلمة أو حكاية" aria-label="بحث في مواد تراسينه">
-  </form>
-</div>
-<h2 class="section-heading">اختار من فين تبدأ</h2>
-<p class="hint">اسحب لليمين أو الشمال واختار قسم.</p>
-<div class="hwrap"><button type="button" class="harrow prev" data-scroll="-1" aria-label="السابق">›</button><div class="hrow" role="list" tabindex="0"><a class="sec-card" href="eras/index.html">
-  <svg class="sec-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
-  <span class="sec-name">الحقب</span>
-  <span class="sec-count">٧ مادة</span>
-  <span class="sec-go" aria-hidden="true">←</span>
-</a><a class="sec-card" href="places/index.html">
-  <svg class="sec-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
-  <span class="sec-name">الأماكن</span>
-  <span class="sec-count">٥ مادة</span>
-  <span class="sec-go" aria-hidden="true">←</span>
-</a><a class="sec-card" href="stories/index.html">
-  <svg class="sec-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v9H9l-5 4V6z"/></svg>
-  <span class="sec-name">الحكايات</span>
-  <span class="sec-count">٥ مادة</span>
-  <span class="sec-go" aria-hidden="true">←</span>
-</a><a class="sec-card" href="words/index.html">
-  <svg class="sec-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h9a4 4 0 0 1 0 8H9l-4 4V5zM15 15h4"/></svg>
-  <span class="sec-name">كلام بورسعيد</span>
-  <span class="sec-count">٣ مادة</span>
-  <span class="sec-go" aria-hidden="true">←</span>
-</a><a class="sec-card" href="archive/index.html">
-  <svg class="sec-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16v12H4zM3 4h18v4H3zM10 12h4"/></svg>
-  <span class="sec-name">الأرشيف</span>
-  <span class="sec-count">٢ مادة</span>
-  <span class="sec-go" aria-hidden="true">←</span>
-</a></div><button type="button" class="harrow next" data-scroll="1" aria-label="التالي">‹</button></div>
-<p class="section-intro">الموقع لسه في أوله: ١٥ مادة، منها ٧ صفحات مستنية مادة من أصحابها. اللي مش موثّق بنسيبه مكتوب عليه «مستني مادة من صاحبها» بدل ما نكتب حكاية مش بتاعة حد.</p>
-<h2 class="section-heading">آخر المواد</h2>
-<p class="hint">اسحب لتشوف الباقي.</p>
-<div class="hwrap"><button type="button" class="harrow prev" data-scroll="-1" aria-label="السابق">›</button><div class="hrow" role="list" tabindex="0"><a class="card" href="eras/farama/index.html"
-   data-area="مش محدد" data-kind="مكان" data-year="مش محدد" data-era="e1" data-text="الفرما (بيلوزيوم) مدينة وميناء على الحد الشرقي لمصر، كانت بوابة الدخول والخروج، واختفت بعد القرن ال١٢. الفرما هي بيلوزيوم (Pelusium) باليوناني، والموقع الأثري معروف دلوقتي باسم تل الفرما. اسم بيلوزيوم جاي من الكلمة اليونانية pelos، ومعناها الطين أو الغرين، على اسم الأرض اللي كانت حوالين المدينة. المدينة كانت على الفرع البيلوزي، وهو أقصى فروع النيل شرقًا، والفرع ده هو اللي كان سبب وجود الميناء: السفن كانت بتدخل من البحر المتوسط للنيل عن طريقه، والقوافل كانت بتيجي من الشام. الفرع البيلوزي اطمى تدريجيًا، وده من أهم أسباب موت المدينة. الدراسة الجيولوجية اللي عندنا بتربط الانسداد السريع للفرع بفيضانات حوالي سنة ٨١٣ و٨١٦ و/أو ٨٢٠ ميلادي، وبتقول إن المية فتحت لنفسها فرع جديد على الساحل غرب بورسعيد، أغلب الظن فرع دمياط. النهارده الفرما بقت بعيدة عن الساحل بحوالي ٣ كم، ومردومة بالرواسب. التوقيت اللي عندنا هو القرن التاسع الميلادي، جاي من الدراسة الجيولوجية. سنة ٦٤٠ دخلها عمرو بن العاص في الفتح العربي لمصر، وفي القرن ال١٢ اتعرضت لهجمات الصليبيين، وبعد كده غابت المدينة. الاسم لسه موجود في المكان: قرية بلوزة اللي جنب الأثر حافظت على الاسم القديم «بيلوز». يعني «بيلوز» مش موقع تالت، هي اسم القرية المجاورة للفرما. بورسعيد نفسها اتأسست سنة ١٨٥٩، يعني هي وريثة المنطقة دي في المكان والتاريخ، ومش امتداد مباشر للفرما. ## الجغرافيا الفرما جزء من منطقة بورسعيد الكبرى. الهيئة العامة للاستعلامات بتدرج الفرما وتنيس والطينة كمدن «منطقة بورسعيد القديمة طبقًا للحدود الإدارية لها»، وبتقول إن مكان الفرما اليوم تل الفرما بعد بورسعيد بعدة كيلومترات. بين بورسعيد وتل الفرما حوالي ٣٢ كم جنوب شرق على نفس خط الساحل، والموقع عند مصبّ الفرع البيلوزي اللي كان بيربط النيل بالبحر. وبورسعيد اتأسست سنة ١٨٥٩، يعني هي الوريث الحديث للمدن التلاتة: الفرما وتنيس والطينة. وعلى خريطة OpenStreetMap إحداثيات تل الفرما (31.0417 شمال، 32.5450 شرق) بتقع جوه نطاق محافظة بورسعيد، وقرية بلوزة اللي جنبه حافظت على اسم بيلوز — الاسم والموقع واحد. مش محدد مكان مش محدد قبل ١٨٥٩ قبل ١٨٥٩">
-  <img class="card-img" src="assets/img/era-farama.jpg" alt="لوحة للفنان جيمس مكبى بتبيّن حصن مهدوم وأطلال الفرما من بعيد" loading="lazy" width="480" height="300">
-  <div class="card-body">
-    <div class="card-meta"><span class="tag">مكان</span><span class="card-area">مش محدد</span><span class="card-era">قبل ١٨٥٩</span></div>
-    <h3 class="card-title">الفرما (بيلوزيوم)</h3>
-    <p class="card-text">مدينة وميناء على الحد الشرقي لمصر، كانت بوابة الدخول والخروج، واختفت بعد القرن ال١٢.</p>
-    
-  </div>
-</a><a class="card" href="eras/tinnis/index.html"
-   data-area="مش نحدد" data-kind="مكان" data-year="مش محدد" data-era="e1" data-text="تنيس جزيرة في بحيرة المنزلة، كانت ميناء كبير ومركز نسج كتان، واتسابت في القرن ال١٣. تنيس كانت مدينة على جزيرة في بحيرة المنزلة، والموقع الأثري معروف باسم تل تنيس. موقعها اللي بين النيل والبحر المتوسط خلّاها من أهم موانئ شرق الدلتا من أواخر العصور القديمة. المدينة كانت مشهورة بصناعة الكتان: الطراز المطرّز، وكسوة الكعبة. والجغرافي المقدسي وصفها في القرن العاشر بقوله: «بغداد صغيرة! جبل من ذهب! ميناء الشرق والغرب». الفرع البيلوزي اللي كان بيغذّي الفرما اطمى في القرن التاسع الميلادي تقريبًا، وبعدها اتنقل ثقل الموانئ في شرق الدلتا. تنيس كانت من أهم موانئ المنطقة في الفترة اللي بعدها. تنيس والفرما كانوا في نفس المنطقة في فترات متتالية، والفرما سابت الساحة بعد ما الفرع البيلوزي اطمى. فضلت مدينة مأهولة ومحصّنة لحد القرن ال١٣، وساعتها خطر الصليبيين كان السبب في هجرها. زي الفرما، تنيس مش امتداد مباشر لبورسعيد: المدينة الحالية اتأسست سنة ١٨٥٩، والاتنين كانوا في نفس المنطقة الواسعة قبلها بقرون. ## الجغرافيا تنيس جزيرة جوه بحيرة المنزلة، في الركن الشمالي الشرقي من البحيرة، على بعد حوالي ٧ كم جنوب غرب بورسعيد، وعلى جنوب قناة المعدية اللي بتربط بورسعيد بمدينة مطارية (جامعة ساوثهامبتون). الجزيرة صغيرة ومفيش عليها سكان، واسمها النهارده «تل تنيس الأثري». إداريًا الجزيرة جوه محافظة بورسعيد. الهيئة العامة للاستعلامات بتقول إن «جزيرة التنيس تقع في الجنوب الغربي لمحافظة بورسعيد والشمال الشرقي لبحيرة المنزلة»، وجهاز شئون البيئة بيسجل «محمية أشتوم الجميل وجزيرة تنيس بمحافظة بورسعيد» وإن جزيرة تنيس داخل بحيرة المنزلة. وعلى مستوى إدارة الآثار، تنيس ضمن آثار بورسعيد: حفائرها وزياراتها الرسمية بتتم مع مدير عام آثار بورسعيد، وفي مايو ٢٠٢٦ تفقّد رئيس الإدارة المركزية لآثار الوجه البحري وسيناء الموقع. علاقتها ببورسعيد: بينهم ٧ كم بس، والبحيرة هي اللي كانت بتخلي تنيس جزيرة. النهارده الوصول ليها باللنش وبياخد حوالي نص ساعة من بورسعيد (الهيئة العامة للاستعلامات). مش نحدد مكان مش محدد قبل ١٨٥٩ قبل ١٨٥٩">
-  <img class="card-img" src="assets/img/tinnis-textile.jpg" alt="طرف عمامة من نسيج الطراز، منسوج في تنيس في القرن العاشر الميلادي، محفوظ في متحف كليفلاند للفنون" loading="lazy" width="480" height="300">
-  <div class="card-body">
-    <div class="card-meta"><span class="tag">مكان</span><span class="card-area">مش نحدد</span><span class="card-era">قبل ١٨٥٩</span></div>
-    <h3 class="card-title">تنيس</h3>
-    <p class="card-text">جزيرة في بحيرة المنزلة، كانت ميناء كبير ومركز نسج كتان، واتسابت في القرن ال١٣.</p>
-    
-  </div>
-</a><a class="card" href="places/fanar/index.html"
-   data-area="الميناء" data-kind="مكان" data-year="1869" data-era="e2" data-text="فنار بورسعيد القديم أول مبنى اتعمل بالخرسانة في مصر، اتبنى في مكانه الحالي سنة ١٨٦٩، ولسه واقف عند مدخل القناة. الفنار اتعمل أول مرة سنة ١٨٥٩ من الخشب، وكان بيضيّ لمسافة ١٠ أميال، عشان يهدي السفن اللي داخلة قناة السويس. بعد ما اتبنى رصيف تمثال دي لسبس، اتبنى الفنار من جديد في مكانه الحالي سنة ١٨٦٩ في عهد الخديوي إسماعيل. اتبنى بالخرسانة، وبيروح له إنه أول مبنى بالخرسانة في مصر والشرق الأوسط. شكله مثمن ولونه رمادي، وطوله ٥٦ متر. كان فوقه كرة بتستخدم لتعيين الوقت، والإضاءة كانت بمصباح يعمل بغاز الاستصباح بيضيّ لمسافة ٢٠ ميل. دلوقتي الكتل الخرسانية والعمارات حاصرت الفنار الأثري من تلات جهات، واتبنى فنار جديد. الميناء مكان 1869 البداية والإنشاء ١٨٥٩–١٨٨٠">
-  <img class="card-img" src="assets/img/lighthouse-1930s.jpg" alt="فنار بورسعيد وسفينة راسية في الميناء في الثلاثينيات" loading="lazy" width="480" height="300">
-  <div class="card-body">
-    <div class="card-meta"><span class="tag">مكان</span><span class="card-area">الميناء</span><span class="card-year">١٨٦٩</span><span class="card-era">البداية والإنشاء</span></div>
-    <h3 class="card-title">فنار بورسعيد القديم</h3>
-    <p class="card-text">أول مبنى اتعمل بالخرسانة في مصر، اتبنى في مكانه الحالي سنة ١٨٦٩، ولسه واقف عند مدخل القناة.</p>
-    
-  </div>
-</a><a class="card" href="places/manakh/index.html"
-   data-area="المناخ" data-kind="مكان" data-year="1952" data-era="e3" data-text="حي المناخ حي حديث اتأسس سنة ١٩٥٢، وجمع بين البيت القديم والامتداد العمراني الجديد. حي المناخ من أحياء بورسعيد الحديثة، وبيرجع تاريخ تأسيسه لسنة ١٩٥٢. الحي بيجمع بين مناطق قديمة، ومناطق امتداد عمراني حديث، وفيه كمان امتداد عشوائي. بيحده من الشمال البحر المتوسط، ومن الجنوب حي الضواحي، ومن الشرق حي العرب، ومن الغرب حي الزهور. المناخ مكان 1952 المقاومة في منطقة القناة ١٩٥١–١٩٥٢">
-  <img class="card-img" src="assets/img/manakh-2014.jpg" alt="شارع في حي المناخ ببورسعيد فيه عمارات وعربيات ونخيل" loading="lazy" width="480" height="300">
-  <div class="card-body">
-    <div class="card-meta"><span class="tag">مكان</span><span class="card-area">المناخ</span><span class="card-year">١٩٥٢</span><span class="card-era">المقاومة في منطقة القناة</span></div>
-    <h3 class="card-title">حي المناخ</h3>
-    <p class="card-text">حي حديث اتأسس سنة ١٩٥٢، وجمع بين البيت القديم والامتداد العمراني الجديد.</p>
-    
-  </div>
-</a><a class="card" href="places/marsa/index.html"
-   data-area="الجنوب" data-kind="مكان" data-year="1915" data-era="e2" data-text="مرسى الصيادين والمراكب المدينة قامت على موقع كان قرية صيادين، والمراكب لسه جزء من شكل الميناء. قبل ما تتأسس بورسعيد، كان الموقع اللي المدينة عليه دلوقتي قرية للصيادين. ولما بدأ حفر القناة، شالت الكراكات كميات ضخمة من أعماق المياه وأضافتها لأراضي المدينة، واتعمل حوض للميناء، وحاجزين للأمواج غربي وشرقي لحماية الميناء من العوامل الطبيعية. الصورة دي من سنة ١٩١٥ تقريبًا، وفيها مراكب في ميناء بورسعيد. الجنوب مكان 1915 البداية والإنشاء ١٨٥٩–١٨٨٠">
-  <img class="card-img" src="assets/img/harbour-boats-1915.jpg" alt="مراكب في ميناء بورسعيد حوالي سنة ١٩١٥" loading="lazy" width="480" height="300">
-  <div class="card-body">
-    <div class="card-meta"><span class="tag">مكان</span><span class="card-area">الجنوب</span><span class="card-year">١٩١٥</span><span class="card-era">البداية والإنشاء</span></div>
-    <h3 class="card-title">مرسى الصيادين والمراكب</h3>
-    <p class="card-text">المدينة قامت على موقع كان قرية صيادين، والمراكب لسه جزء من شكل الميناء.</p>
-    
-  </div>
-</a><a class="card" href="places/sharq/index.html"
-   data-area="الشرق" data-kind="مكان" data-year="1880" data-era="e2" data-text="حي الشرق والحي الأوروبي من أقدم أحياء المدينة، وكان ساكن فيه مهندسو شركة القناة الأجانب، فعرف بالحي الإفرنجي. حي الشرق بيرجع تأسيسه لسنة ١٨٨٠، وكان ساكن فيه مهندسو شركة قناة السويس الأجانب، فعرف بالحي الأوروبي أو الحي الإفرنجي. بيحده من الشمال البحر المتوسط، ومن الجنوب قناة الاتصال بين قناة السويس وبحيرة المنزلة، ومن الشرق الميناء التجاري وقناة السويس، ومن الغرب حي العرب. الصورة دي من حوالي سنة ١٩١٠، وفيها شارع في بورسعيد قدام فندق إيسترن إكستشينج. الشرق مكان 1880 البداية والإنشاء ١٨٥٩–١٨٨٠">
-  <img class="card-img" src="assets/img/street-1910s.jpg" alt="شارع في بورسعيد قدام فندق إيسترن إكستشينج حوالي سنة ١٩١٠" loading="lazy" width="480" height="300">
-  <div class="card-body">
-    <div class="card-meta"><span class="tag">مكان</span><span class="card-area">الشرق</span><span class="card-year">١٨٨٠</span><span class="card-era">البداية والإنشاء</span></div>
-    <h3 class="card-title">حي الشرق والحي الأوروبي</h3>
-    <p class="card-text">من أقدم أحياء المدينة، وكان ساكن فيه مهندسو شركة القناة الأجانب، فعرف بالحي الإفرنجي.</p>
-    
-  </div>
-</a></div><button type="button" class="harrow next" data-scroll="1" aria-label="التالي">‹</button></div>
-<p class="more"><a href="search/index.html">كل المواد والبحث بالحي والنوع والسنة</a></p>
-<h2 class="section-heading">عندك مادة؟</h2>
-<p>لو عندك حكاية، أو صورة قديمة، أو كلمة بورسعيدية، ابعتلنا في دقيقة. الاسم اللي هيظهر مع مادتك انت اللي تختاره، ومش بننشر حاجة قبل ما تشوف النص وتوافق عليه.</p>
-<p><a class="button" href="submit/index.html">ابعت مادتك</a></p></main>
-<footer class="wrap site-footer">
-  <p><a href="search/index.html">البحث</a> · <a href="privacy/index.html">الخصوصية والحقوق</a> · <a href="submit/index.html">ابعت مادتك</a></p>
-  <p>تراسينه، توثيق تراث بورسعيد. تابعنا على <a href="https://www.facebook.com/share/18ZYJCBV1z/">صفحة تراسينه</a> على فيسبوك. آخر تحديث 11 ديسمبر 2026. علم محافظة بورسعيد (تصميم 2011) من ويكيميديا كومنز. كل صورة على الموقع مكتوب تحتها مصدرها ورخصتها.</p>
-</footer>
-<script src="assets/app.js"></script>
+<main class="page">
+  <header class="hero">
+    <h1>💾 Dragonwilds Save Backup Manager - Keep Your Dragonwilds Saves Safer</h1>
+    <p class="lead">Dragonwilds Save Backup Manager is a Windows companion project for RuneScape: Dragonwilds. It focuses on save file backups and restore planning, giving you a clearer way to protect your game progress before something goes wrong.</p>
+    <p><a class="primary-button" href="https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases">Visit this link to download the application</a></p>
+    <p>The button opens the project releases page on GitHub. Use that page to get the packaged release.</p>
+  </header>
+
+  <section class="card">
+    <h2>🧭 What This App Does</h2>
+    <p>Dragonwilds Save Backup Manager is built around a simple idea: your saves deserve a safety copy. The project is a game companion for RuneScape: Dragonwilds on Windows. It helps you think through save file backups and restore planning in one organized place.</p>
+    <p>Instead of hunting through folders by hand and hoping you picked the right file, the app is meant to make save management easier to understand. You can use it as part of a routine that keeps older copies of your progress available when you need them.</p>
+    <ul>
+      <li>Organize save backup planning for your Dragonwilds progress.</li>
+      <li>Create a clearer routine before big play sessions or risky changes.</li>
+      <li>Keep backup copies separate from the live save files you use.</li>
+      <li>Plan how you would restore a save if something goes wrong.</li>
+      <li>Use a Windows desktop companion built for game save management.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>🛡️ Why Backups Matter</h2>
+    <p>Game progress can be lost for many ordinary reasons: a file gets overwritten, a folder is moved, a drive has a problem, or a change does not go as planned. Backups give you a second copy that is not part of your normal day-to-day save file. That second copy is what makes recovery possible.</p>
+    <p>Good backup habits are not complicated. The key is to make copies regularly, keep them in a place you can find later, and name them in a way that tells you when they were made. Dragonwilds Save Backup Manager is designed to support that kind of save-management routine for RuneScape: Dragonwilds players on Windows.</p>
+    <p>Restore planning matters just as much as making the backup. A backup is only useful if you know where it is and how you would put it back. Thinking through that process ahead of time keeps a stressful moment from becoming a confusing one.</p>
+  </section>
+
+  <section class="card">
+    <h2>📥 Download and Run</h2>
+    <p>Visit this link to download the application: <a class="text-link" href="https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases">https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases</a>.</p>
+    <p>After the download finishes, open the downloaded file to start the application on your Windows PC. Keep the releases<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dragonwilds Save Backup Manager - Windows Save Backup Companion</title>
+<meta name="description" content="Dragonwilds Save Backup Manager is a Windows companion for RuneScape: Dragonwilds focused on save file backups and restore planning. Visit the releases page to download the application.">
+<meta name="keywords" content="data-backup, desktop-app, game-companion, runescape-dragonwilds, save-backup, save-management, windows, dragonwilds save backup manager">
+<meta name="author" content="dragonwilds-save-backup-manager">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases">
+<meta property="og:title" content="Dragonwilds Save Backup Manager - Keep Your Dragonwilds Saves Safer">
+<meta property="og:description" content="A Windows companion project for RuneScape: Dragonwilds focused on save file backups and restore planning. Use the releases page to download the packaged release.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dragonwilds Save Backup Manager - Keep Your Dragonwilds Saves Safer">
+<meta name="twitter:description" content="A Windows companion for RuneScape: Dragonwilds focused on save file backups and restore planning.">
+<meta name="theme-color" content="#1f2937">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Dragonwilds Save Backup Manager",
+  "description": "Dragonwilds Save Backup Manager is a Windows companion project for RuneScape: Dragonwilds, focused on save file backups and restore planning.",
+  "operatingSystem": "Windows",
+  "applicationCategory": "UtilitiesApplication",
+  "url": "https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases",
+  "downloadUrl": "https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases",
+  "keywords": "data-backup, desktop-app, game-companion, runescape-dragonwilds, save-backup, save-management, windows"
+}
+</script>
+<style>
+  :root {
+    --bg-start: #eef2ff;
+    --bg-end: #f8fafc;
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #4b5563;
+    --border: #e5e7eb;
+    --accent-a: #ff7a18;
+    --accent-b: #af002d;
+    --accent-c: #5b21b6;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background: radial-gradient(circle at top left, var(--bg-start), #f8fafc 48%, var(--bg-end));
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 32px 18px 64px;
+  }
+
+  .hero {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 34px 30px;
+    box-shadow: 0 14px 40px rgba(15, 23, 42, 0.08);
+  }
+
+  h1 {
+    margin: 0 0 18px;
+    font-size: clamp(2rem, 5vw, 3.15rem);
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+    color: #111827;
+  }
+
+  h2 {
+    margin: 0 0 12px;
+    font-size: 1.45rem;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    color: #111827;
+  }
+
+  h3 {
+    margin: 20px 0 6px;
+    font-size: 1.05rem;
+    line-height: 1.4;
+    color: #111827;
+  }
+
+  p {
+    margin: 0 0 14px;
+    color: var(--muted);
+  }
+
+  .lead {
+    max-width: 72ch;
+    font-size: 1.13rem;
+    color: #374151;
+    margin-bottom: 24px;
+  }
+
+  .primary-button {
+    display: inline-block;
+    padding: 17px 28px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--accent-a), var(--accent-b) 55%, var(--accent-c));
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 1rem;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 14px 28px rgba(175, 0, 45, 0.26);
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+  }
+
+  .primary-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 18px 34px rgba(175, 0, 45, 0.32);
+  }
+
+  .primary-button:focus {
+    outline: 3px solid rgba(91, 33, 182, 0.35);
+    outline-offset: 3px;
+  }
+
+  .text-link {
+    color: #5b21b6;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+  }
+
+  .text-link:hover {
+    color: #3b0f8f;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 26px 28px;
+    margin-top: 22px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  }
+
+  ul, ol {
+    margin: 0 0 14px;
+    padding-left: 26px;
+    color: var(--muted);
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  .faq p {
+    margin-bottom: 10px;
+  }
+
+  @media (max-width: 640px) {
+    body {
+      font-size: 16px;
+    }
+
+    .page {
+      padding: 18px 12px 44px;
+    }
+
+    .hero {
+      padding: 24px 20px;
+      border-radius: 18px;
+    }
+
+    .card {
+      padding: 22px 20px;
+    }
+
+    .primary-button {
+      display: block;
+      width: 100%;
+      padding: 16px 20px;
+    }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>💾 Dragonwilds Save Backup Manager - Keep Your Dragonwilds Saves Safer</h1>
+    <p class="lead">Dragonwilds Save Backup Manager is a Windows companion project for RuneScape: Dragonwilds. It focuses on save file backups and restore planning, giving you a clearer way to protect your game progress before something goes wrong.</p>
+    <p><a class="primary-button" href="https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases">Visit this link to download the application</a></p>
+    <p>The button opens the project releases page on GitHub. Use that page to get the packaged release.</p>
+  </header>
+
+  <section class="card">
+    <h2>🧭 What This App Does</h2>
+    <p>Dragonwilds Save Backup Manager is built around a simple idea: your saves deserve a safety copy. The project is a game companion for RuneScape: Dragonwilds on Windows. It helps you think through save file backups and restore planning in one organized place.</p>
+    <p>Instead of hunting through folders by hand and hoping you picked the right file, the app is meant to make save management easier to understand. You can use it as part of a routine that keeps older copies of your progress available when you need them.</p>
+    <ul>
+      <li>Organize save backup planning for your Dragonwilds progress.</li>
+      <li>Create a clearer routine before big play sessions or risky changes.</li>
+      <li>Keep backup copies separate from the live save files you use.</li>
+      <li>Plan how you would restore a save if something goes wrong.</li>
+      <li>Use a Windows desktop companion built for game save management.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>🛡️ Why Backups Matter</h2>
+    <p>Game progress can be lost for many ordinary reasons: a file gets overwritten, a folder is moved, a drive has a problem, or a change does not go as planned. Backups give you a second copy that is not part of your normal day-to-day save file. That second copy is what makes recovery possible.</p>
+    <p>Good backup habits are not complicated. The key is to make copies regularly, keep them in a place you can find later, and name them in a way that tells you when they were made. Dragonwilds Save Backup Manager is designed to support that kind of save-management routine for RuneScape: Dragonwilds players on Windows.</p>
+    <p>Restore planning matters just as much as making the backup. A backup is only useful if you know where it is and how you would put it back. Thinking through that process ahead of time keeps a stressful moment from becoming a confusing one.</p>
+  </section>
+
+  <section class="card">
+    <h2>📥 Download and Run</h2>
+    <p>Visit this link to download the application: <a class="text-link" href="https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases">https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases</a>.</p>
+    <p>After the download finishes, open the downloaded file to start the application on your Windows PC. Keep the releases page bookmarked so you can return to it later when you want to check for a newer packaged release.</p>
+    <ol>
+      <li>Open your web browser.</li>
+      <li>Go to the releases link shown above.</li>
+      <li>Choose the latest packaged release listed on the page.</li>
+      <li>Save the download to a folder you can easily find, such as Downloads.</li>
+      <li>When the download is complete, open the file to start the application.</li>
+    </ol>
+    <p><a class="primary-button" href="https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases">Visit this link to download the application</a></p>
+  </section>
+
+  <section class="card">
+    <h2>🚀 Getting Started</h2>
+    <p>You do not need programming knowledge to use this project. Start by downloading the application from the releases page. Once it is open on your Windows computer, take a moment to look through the main screen and the available options before making any changes.</p>
+    <p>A calm first session is the best first session. Use the app to set up a simple backup plan for your RuneScape: Dragonwilds saves. Pick a folder where backup copies will live, and choose a naming style that includes the date so each copy is easy to tell apart.</p>
+    <h3>First Steps</h3>
+    <ol>
+      <li>Download the application using the releases link.</li>
+      <li>Open the application on your Windows PC.</li>
+      <li>Locate the save files you want to protect.</li>
+      <li>Choose a backup folder that is separate from your live save folder.</li>
+      <li>Create your first backup copy.</li>
+      <li>Write down where the backup copy is stored.</li>
+    </ol>
+    <p>After the first backup, repeat the process on a schedule that fits how often you play. A backup made before a long session or a major in-game decision is often the most valuable one.</p>
+  </section>
+
+  <section class="card">
+    <h2>✨ Features at a Glance</h2>
+    <ul>
+      <li>Save backup planning for RuneScape: Dragonwilds players.</li>
+      <li>Restore planning so you know how to bring a copy back.</li>
+      <li>Save management that keeps backup copies organized.</li>
+      <li>A Windows desktop companion with a straightforward approach.</li>
+      <li>Packaged releases available from the project releases page.</li>
+      <li>Documentation included with the project for reference.</li>
+      <li>Topics covering data backup, game companion tools, and Windows desktop use.</li>
+    </ul>
+    <p>The project is focused on backups and restore planning. It is not a game mod, and it does not change how RuneScape: Dragonwilds plays. Its purpose is to help you manage copies of your save data with more confidence.</p>
+  </section>
+
+  <section class="card">
+    <h2>💻 System Requirements</h2>
+    <p>Dragonwilds Save Backup Manager is a Windows companion project. The following setup is recommended for a smooth experience:</p>
+    <ul>
+      <li>Windows 10 or Windows 11, 64-bit edition.</li>
+      <li>A modern multi-core processor.</li>
+      <li>4 GB of memory or more.</li>
+      <li>At least 200 MB of free disk space for the application and backup copies.</li>
+      <li>A display with a resolution of 1280 x 720 or higher.</li>
+      <li>Permission to read and write files in the folders you choose for saves and backups.</li>
+      <li>An internet connection for downloading the application and checking for new releases.</li>
+    </ul>
+    <p>Backup storage needs grow with the number of copies you keep. If you plan to hold many backups, choose a drive with plenty of free space or use a separate backup drive.</p>
+  </section>
+
+  <section class="card">
+    <h2>🗂️ Restore Planning Basics</h2>
+    <p>Restore planning is the part of save management that answers a simple question: if you needed an older save, what would you do? The answer should be written down somewhere you can find it, not kept only in your memory.</p>
+    <p>A practical restore plan includes the location of your backups, the date or label of each copy, and the folder where the live save files belong. Before restoring anything, close the game so the save files are not in use. Then copy the chosen backup into the correct save folder and confirm the file name matches what the game expects.</p>
+    <h3>Restore Plan Checklist</h3>
+    <ul>
+      <li>Know the folder that holds your live save files.</li>
+      <li>Know the folder that holds your backup copies.</li>
+      <li>Keep a date or label on every backup.</li>
+      <li>Close the game before replacing any save file.</li>
+      <li>Make a fresh backup of the current save before restoring an older one.</li>
+      <li>Test the restored save in a safe session before continuing normal play.</li>
+    </ul>
+    <p>Planning ahead turns a restore from a guessing game into a short list of steps you already understand.</p>
+  </section>
+
+  <section class="card">
+    <h2>🧰 Tips for Safe Save Management</h2>
+    <ul>
+      <li>Back up before long play sessions, major updates, or big in-game decisions.</li>
+      <li>Keep more than one backup copy so a single bad file does not remove your only option.</li>
+      <li>Store backups on a different drive when possible.</li>
+      <li>Use clear folder names that include the date and a short description.</li>
+      <li>Do not move or rename live save files while the game is running.</li>
+      <li>Check that a backup file is present and not empty before you rely on it.</li>
+      <li>Review your backup folder every few weeks and remove old copies you no longer need.</li>
+    </ul>
+    <p>Small habits repeated over time are what make save management reliable. A quick backup takes far less effort than rebuilding lost progress.</p>
+  </section>
+
+  <section class="card faq">
+    <h2>❓ Common Questions</h2>
+    <h3>How do I download the application?</h3>
+    <p>Visit the releases page at <a class="text-link" href="https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases">https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases</a> and choose the latest packaged release.</p>
+    <h3>Do I need to know how to code?</h3>
+    <p>No. The project is intended as an end-user desktop companion for Windows. You download it, open it, and use it to support your save backup routine.</p>
+    <h3>Where should I keep my backups?</h3>
+    <p>Choose a folder that is separate from your live save folder. A different drive is even better because it reduces the chance that one drive problem affects both copies.</p>
+    <h3>How often should I make a backup?</h3>
+    <p>Make a backup as often as your progress matters to you. Many players back up before each long session and before any major change.</p>
+    <h3>What should I do before restoring a save?</h3>
+    <p>Close the game, make a fresh backup of the current save, then copy the older backup into the correct save folder. Confirm the restored save works before continuing normal play.</p>
+    <h3>Where can I find updates?</h3>
+    <p>Return to the releases page and look for a newer packaged release. The page is the official place to get the application.</p>
+  </section>
+
+  <section class="card">
+    <h2>📚 About the Project</h2>
+    <p>Dragonwilds Save Backup Manager is an open project hosted on GitHub under the repository name dragonwilds-save-backup-manager. Its topics include data backup, desktop app, game companion, RuneScape: Dragonwilds, save backup, save management, and Windows.</p>
+    <p>The project provides documentation and packaged releases. You can explore the repository to learn more about how the companion is organized and to find the latest release. The releases page remains the main place to download the application.</p>
+    <p>Use this link to download the application: <a class="text-link" href="https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases">https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases</a>.</p>
+    <p><a class="primary-button" href="https://github.com/Mehmets7344/dragonwilds-save-backup-manager/releases">Visit this link to download the application</a></p>
+  </section>
+</main>
 </body>
 </html>
